@@ -5,7 +5,7 @@ Disallow: /page/*/?s=
 Disallow: /search/
 Allow: /wp-admin/admin-ajax.php
 
-Sitemap: /sitemap.xml
+Sitemap: https://lionserver123.github.io/9m001/sitemap.xml
 
-Sitemap: /sitemapgoogle.xml
-Sitemap: /sitemapgoogle.html
+Sitemap: https://lionserver123.github.io/9m001/sitemapgoogle.xml
+Sitemap: https://lionserver123.github.io/9m001/sitemapgoogle.html

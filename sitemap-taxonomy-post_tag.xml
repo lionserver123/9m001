@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/9m001/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 	<url>
-		<loc>/tag/9m%E5%A8%9B%E6%A8%82%E5%9F%8E.html</loc>
+		<loc>https://lionserver123.github.io/9m001/tag/9m%E5%A8%9B%E6%A8%82%E5%9F%8E.html</loc>
 	</url>
 	<url>
-		<loc>/tag/9m%E5%A8%9B%E6%A8%82%E5%9F%8E%E5%84%AA%E6%83%A0.html</loc>
+		<loc>https://lionserver123.github.io/9m001/tag/9m%E5%A8%9B%E6%A8%82%E5%9F%8E%E5%84%AA%E6%83%A0.html</loc>
 	</url>
 	<url>
-		<loc>/tag/%E5%84%AA%E6%83%A0%E7%A2%BC.html</loc>
+		<loc>https://lionserver123.github.io/9m001/tag/%E5%84%AA%E6%83%A0%E7%A2%BC.html</loc>
 	</url>
 </urlset>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://lionserver123.github.io/9m001/wp-content/plugins/slim-seo/src/Sitemaps/style.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 	<url>
-		<loc>/9m.html</loc>
+		<loc>https://lionserver123.github.io/9m001/9m.html</loc>
 	</url>
 	<url>
-		<loc>/9m-casino.html</loc>
+		<loc>https://lionserver123.github.io/9m001/9m-casino.html</loc>
 	</url>
 	<url>
-		<loc>/9m-bonus.html</loc>
+		<loc>https://lionserver123.github.io/9m001/9m-bonus.html</loc>
 	</url>
 </urlset>

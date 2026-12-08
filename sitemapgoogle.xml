@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?><?xml-stylesheet type='text/xsl' href='/wp-content/plugins/google-sitemap-generator/sitemap.xsl'?><!-- sitemap-generator-url='http://www.arnebrachhold.de' sitemap-generator-version='4.1.26' -->
-<!-- generated-on='2026-12-08 am 8:20' -->
+<?xml version='1.0' encoding='UTF-8'?><?xml-stylesheet type='text/xsl' href='https://lionserver123.github.io/9m001/wp-content/plugins/google-sitemap-generator/sitemap.xsl'?><!-- sitemap-generator-url='http://www.arnebrachhold.de' sitemap-generator-version='4.1.26' -->
+<!-- generated-on='2026-12-08 am 9:37' -->
 <sitemapindex xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd' xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>	<sitemap>
-		<loc>/sitemapgoogle-misc.xml</loc>
+		<loc>https://lionserver123.github.io/9m001/sitemapgoogle-misc.xml</loc>
 		<lastmod>2026-11-10T12:49:06+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>/post-sitemap.xml</loc>
+		<loc>https://lionserver123.github.io/9m001/post-sitemap.xml</loc>
 		<lastmod>2026-08-12T01:51:48+00:00</lastmod>
 	</sitemap>
 	<sitemap>
-		<loc>/page-sitemap.xml</loc>
+		<loc>https://lionserver123.github.io/9m001/page-sitemap.xml</loc>
 		<lastmod>2026-08-02T17:27:15+00:00</lastmod>
 	</sitemap>
-</sitemapindex><!-- Request ID: a7262c7187f042544a6c438a853fb5bd; Queries for sitemap: 5; Total queries: 66; Seconds: 0.01; Memory for sitemap: 1KB; Total memory: 24MB -->
+</sitemapindex><!-- Request ID: 017aaf7b0c5a8453c2018fdd8666b4e7; Queries for sitemap: 5; Total queries: 66; Seconds: 0.01; Memory for sitemap: 1KB; Total memory: 16MB -->
